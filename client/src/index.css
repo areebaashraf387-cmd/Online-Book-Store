@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #101016;
+  color: #f5eaf1;
+  font-family: 'Inter', sans-serif;
+}
+
+.dashboard-page {
+  min-height: 100vh;
+  padding-top: 40px !important;
+  padding-bottom: 40px !important;
+  background: radial-gradient(circle at top right, #402039 0, transparent 34%), #101016;
+}
+
+.dashboard-container {
+  max-width: 1440px;
+}
+
+.dashboard-heading {
+  color: #fff1f7;
+  letter-spacing: -1px;
+  font-size: 30px;
+}
+
+.dashboard-subheading {
+  color: #ffe3f0;
+}
+
+.dashboard-label {
+  color: #f472b6 !important;
+  letter-spacing: 1.5px;
+  font-size: 12px;
+}
+
+.btn {
+  border-radius: 9px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-primary,
+.btn-success {
+  background: #e94b9b;
+  border-color: #e94b9b;
+  color: #160b12;
+  box-shadow: 0 4px 14px rgba(233, 75, 155, 0.2);
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+  background: #f36ab0;
+  border-color: #f36ab0;
+  color: #160b12;
+  transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+  color: #f58abd;
+  border-color: #9e4776;
+}
+
+.btn-outline-primary:hover {
+  background: #e94b9b;
+  border-color: #e94b9b;
+  color: #160b12;
+}
+
+.btn-secondary {
+  background: #34303a;
+  border-color: #514654;
+  color: #f8eaf1;
+}
+
+.btn-secondary:hover {
+  background: #49404d;
+  border-color: #685767;
+  color: #ffffff;
+}
+
+.btn-danger {
+  background: #8f285d;
+  border-color: #8f285d;
+  color: #ffffff;
+}
+
+.btn-danger:hover {
+  background: #b83278;
+  border-color: #b83278;
+  color: #ffffff;
+}
+
+.btn-outline-danger {
+  color: #f58abd;
+  border-color: #a74476;
+}
+
+.btn-outline-danger:hover {
+  background: #8f285d;
+  border-color: #8f285d;
+  color: #ffffff;
+}
+
+.card {
+  border: 1px solid #342535 !important;
+  border-radius: 14px !important;
+  background: #1b1720;
+  color: #f5eaf1;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22) !important;
+}
+
+.card-body {
+  padding: 26px !important;
+}
+
+.book-count {
+  font-size: 30px;
+  color: #f472b6;
+}
+
+.text-muted {
+  color: #b7a8b3 !important;
+}
+
+.text-primary {
+  color: #f472b6 !important;
+}
+
+.form-label {
+  color: #f3dce8;
+  font-weight: 500;
+}
+
+.form-control {
+  min-height: 43px;
+  padding: 10px 14px;
+  border: 1px solid #493545;
+  border-radius: 9px;
+  font-size: 13px;
+  background: #121017;
+  color: #fff1f7;
+}
+
+.form-control::placeholder {
+  color: #9c8997;
+}
+
+.form-control:focus {
+  border-color: #e879b2;
+  box-shadow: 0 0 0 3px rgba(233, 75, 155, 0.16);
+  background: #17121b;
+  color: #fff1f7;
+}
+
+.form-control:disabled {
+  background: #211a25;
+  color: #a998a6;
+}
+
+.table {
+  margin-bottom: 0;
+  vertical-align: middle;
+  --bs-table-color: #eadde6;
+  --bs-table-bg: transparent;
+  --bs-table-border-color: #382a38;
+  --bs-table-hover-color: #fff1f7;
+  --bs-table-hover-bg: #2a1d2b;
+}
+
+.table thead th {
+  padding: 15px 12px;
+  background: #2a202c;
+  color: #d8b9cc;
+  border-bottom: 1px solid #493545;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.table tbody td {
+  padding: 17px 12px;
+  color: #eadde6;
+  border-bottom: 1px solid #382a38;
+  font-size: 13px;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-hover tbody tr:hover {
+  --bs-table-bg-state: #2a1d2b;
+}
+
+.table-light {
+  --bs-table-color: #d8b9cc;
+  --bs-table-bg: #2a202c;
+  --bs-table-border-color: #493545;
+}
+
+.alert-danger {
+  background: #3b1d30;
+  border-color: #783958;
+  color: #ffd4e8;
+}
+
+.dashboard-footer {
+  color: #9c8997;
+}
+
+.form-page {
+  min-height: 100vh;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background: radial-gradient(circle at top right, #402039 0, transparent 34%), #101016;
+}
+
+fieldset:disabled {
+  opacity: 0.75;
+}
+
+@media (max-width: 768px) {
+  .dashboard-page,
+  .form-page {
+    padding-top: 24px !important;
+  }
+
+  .dashboard-heading {
+    font-size: 25px;
+  }
+
+  .card-body {
+    padding: 18px !important;
+  }
+
+  .table tbody td {
+    padding: 13px 10px;
+  }
+}
+
+.Toastify__toast-theme--dark {
+  background: #1b1720;
+  color: #f5eaf1;
+  border: 1px solid #493545;
+}
+
+.Toastify__progress-bar {
+  background: #e94b9b;
+}
